@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BorrowBox is a student concept for borrowing useful items for a short time. Don't buy it. Borrow it.">
+  <title>Contact & borrow request | BorrowBox</title>
+  <!-- This one external CSS file styles every page. -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- Shared navigation: these links open the other HTML files. -->
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html" aria-label="BorrowBox home">
+        <span class="brand-icon" aria-hidden="true">b.</span>BorrowBox<span class="brand-dot">.</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse items</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page" class="active">Contact</a>
+      </nav>
+      <a class="button button-small header-cta" href="contact.html#borrow-form">Start borrowing</a>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-intro container">
+      <p class="eyebrow">LET'S MAKE A PLAN</p><h1>A small request.<br><span>A new possibility.</span></h1>
+      <p>Try the borrowing form or explore the questions below.<br>We'll keep the idea simple.</p>
+    </section>
+    <section class="container contact-layout" id="borrow-form">
+      <aside class="contact-aside">
+        <p class="eyebrow">START HERE</p><h2>What do you<br>have in mind?</h2>
+        <p>Found something useful? Pick the item and the time you would like to borrow it.</p>
+        <div class="contact-detail"><h3>Project location</h3><p>FAST-NUCES<br>Faisalabad–Chiniot Campus</p></div>
+        <div class="contact-detail"><h3>Example contact</h3><p>hello@borrowbox.example<br><span class="small-note">Example address, not a working inbox.</span></p></div>
+        <div class="contact-detail"><h3>Borrowing hours</h3><p>Pickup and return times would be arranged with the owner.</p></div>
+        <a class="text-link" href="browse.html">Still deciding? Browse the items</a>
+      </aside>
+      <div class="form-panel">
+        <h2>Try a borrow request</h2>
+        <p class="form-notice">Practice form: use example details. Nothing is sent, saved or reserved.</p>
+        <!-- HTML checks the required fields and email format.
+             This form opens a static information page.
+             Fields have no name attributes so personal details are not added to the URL. -->
+        <form action="request-preview.html" method="get">
+          <div class="form-row">
+            <div class="form-field"><label for="full-name">Full name *</label><input type="text" id="full-name" placeholder="e.g. Demo Student" required minlength="2" maxlength="80" autocomplete="off"></div>
+            <div class="form-field"><label for="email">Email address *</label><input type="email" id="email" placeholder="e.g. student@example.com" required maxlength="120" autocomplete="off"></div>
+          </div>
+          <div class="form-field"><label for="item">What would you like to borrow? *</label>
+            <select id="item" required>
+              <option value="" disabled selected>Choose an item or a general question</option>
+              <option>Mirrorless Camera</option>
+              <option>Portable Projector</option>
+              <option>Wireless Game Controller</option>
+              <option>Cordless Drill Kit</option>
+              <option>4-Person Camping Tent</option>
+              <option>Classic Formal Blazer</option>
+              <option>Portable Speaker</option>
+              <option>LED Event Light Kit</option>
+              <option>General question</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-field"><label for="start-date">Preferred start date</label><input type="date" id="start-date"><small>Optional for a general question.</small></div>
+            <div class="form-field"><label for="duration">Borrowing duration</label><select id="duration"><option>1 day</option><option>2 days</option><option>3 days</option><option>4 days</option><option>5 days</option><option>6 days</option><option>7 days</option></select></div>
+          </div>
+          <div class="form-field"><label for="message">Anything else we should know?</label><textarea id="message" rows="4" maxlength="600" placeholder="Tell us about your plan, size needs or questions."></textarea></div>
+          <label class="checkbox-label"><input type="checkbox" required> <span>I understand this is a practice form and no booking will be made. *</span></label>
+          <button class="button wide-button" type="submit">Explore the next steps</button>
+          <p class="small-note">* Required fields. Your browser checks the form before opening the demo information page.</p>
+        </form>
+      </div>
+    </section>
+    <section class="section container faq-section" id="faq">
+      <div><p class="eyebrow">A FEW USEFUL ANSWERS</p><h2>Before you borrow.</h2><p>Small details make a better experience.</p></div>
+      <div class="faq-list">
+        <details><summary>Can I make a real booking here?</summary><p>No. BorrowBox is a student concept. You can explore the catalogue and try the form, but no message, payment or reservation is processed.</p></details>
+        <details><summary>How is the borrowing cost calculated?</summary><p>The sample rental cost is the daily price multiplied by the number of days. For example, a PKR 600 drill for 2 days would be PKR 1,200. Any deposit would be agreed separately.</p></details>
+        <details><summary>Where would I collect an item?</summary><p>In a real service, the borrower and owner would agree a convenient pickup location and time. The catalogue uses campus pickup as an example.</p></details>
+        <details><summary>What if I need the item for longer?</summary><p>Ask the owner before the return time. Any extension would depend on availability and an agreed additional price.</p></details>
+        <details><summary>What should I check before returning it?</summary><p>Check the item, packaging and included accessories. Clean or dry it as agreed and return it at the arranged time.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="brand-icon" aria-hidden="true">b.</span>BorrowBox.</a>
+        <p>Good things. Just when you need them.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <a href="browse.html">Browse all items</a>
+        <a href="about.html">Our idea</a>
+        <a href="contact.html">Get in touch</a>
+      </div>
+      <div>
+        <h2>Borrow better</h2>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="about.html#care">Care &amp; returns</a>
+        <a href="contact.html#faq">Common questions</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 BorrowBox. An ICT student project.</p>
+      <p>Concept website. Items, prices and availability are examples.</p>
+    </div>
+  </footer>
+</body>
+</html>
